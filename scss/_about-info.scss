@@ -1,0 +1,110 @@
+// ==========================================================================
+// Стили секции информации о студии (.about-info)
+// ==========================================================================
+
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.about-info {
+  position: relative;
+  width: 100%;
+  min-height: 720px;
+  background-image: url('../img/about-bg.png');
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 60px;
+  padding-bottom: 50px;
+
+  @include xl {
+    min-height: 600px;
+    padding-top: 50px;
+  }
+
+  @include lg {
+    padding-top: 40px;
+  }
+
+  @include md {
+    min-height: 480px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-position: center;
+  }
+
+  @include sm {
+    min-height: 400px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    max-width: 440px;
+
+    @include md {
+      max-width: 280px;
+    }
+
+    @include sm {
+      max-width: 240px;
+    }
+  }
+
+  &__title {
+    font-family: $font-base;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $color-black;
+    margin-bottom: 24px;
+
+    @include xl {
+      font-size: 44px;
+      margin-bottom: 20px;
+    }
+
+    @include lg {
+      font-size: 38px;
+      margin-bottom: 16px;
+    }
+
+    @include md {
+      font-size: 32px;
+      margin-bottom: 14px;
+    }
+
+    @include sm {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+  }
+
+  &__text {
+    font-family: $font-base;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: $color-black;
+
+    @include xl {
+      font-size: 24px;
+    }
+
+    @include lg {
+      font-size: 20px;
+    }
+
+    @include md {
+      font-size: 16px;
+      line-height: 1.35;
+    }
+
+    @include sm {
+      font-size: 15px;
+    }
+  }
+}

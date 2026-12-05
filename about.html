@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Studio — О нас</title>
+  <meta name="description" content="Фотостудия Photo studio — команда профессионалов, влюбленных в свое дело. Узнайте больше о нашей студии, оборудовании и подходе к фотосессиям.">
+  <!-- Внешние библиотеки по ТЗ -->
+  <link rel="stylesheet" href="vendor/animate.min.css">
+  <link rel="stylesheet" href="vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo" aria-label="Photo Studio Главная">
+          <img src="img/logo.png" alt="Логотип Photo Studio" class="header__logo-img" width="83" height="58">
+          <span class="header__logo-text">Photo studio</span>
+        </a>
+        <button class="header__burger" aria-label="Открыть мобильное меню" aria-expanded="false" aria-controls="main-navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav" id="main-navigation" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="index.html" class="nav__link">Главная</a>
+            </li>
+            <li class="nav__item">
+              <a href="about.html" class="nav__link nav__link--active" aria-current="page">О нас</a>
+            </li>
+            <li class="nav__item">
+              <a href="services.html" class="nav__link">Услуги</a>
+            </li>
+            <li class="nav__item">
+              <a href="contacts.html" class="nav__link">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content">
+          <h1 class="hero__title">Photo studio -</h1>
+          <p class="hero__subtitle">место, где можно зафиксировать
+идеальные моменты</p>
+          <div class="hero__action">
+            <a href="services.html" class="btn">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about-info">
+      <div class="container">
+        <div class="about-info__content">
+          <h2 class="about-info__title">О нас</h2>
+          <p class="about-info__text">Фотостудия Photo studio - это команда профессионалов, влюбленных в свое дело. Мы объединили техническое совершенство с творческим подходом, чтобы каждый снимок был безупречен.</p>
+        </div>
+      </div>
+    </section>
+    <section class="why-us">
+      <div class="container">
+        <h2 class="why-us__title">Почему именно мы?</h2>
+        <div class="why-us__grid">
+          <article class="feature-card">
+            <div class="feature-card__photo-wrapper">
+              <img src="img/feature-1.png" alt="Фотограф за работой" class="feature-card__photo" width="239" height="172" loading="lazy">
+            </div>
+            <p class="feature-card__text">Наши фотографы - 
+опытные профессионалы, 
+объединяющие мастерство 
+с художественным талантом</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__photo-wrapper">
+              <img src="img/feature-2.png" alt="Обработка снимков на ноутбуке" class="feature-card__photo" width="239" height="172" loading="lazy">
+            </div>
+            <p class="feature-card__text">Результат - быстрее, 
+чем вы успеете 
+соскучиться по этому дню</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__photo-wrapper">
+              <img src="img/feature-3.png" alt="Студийный свет и штативы" class="feature-card__photo" width="239" height="172" loading="lazy">
+            </div>
+            <p class="feature-card__text">Наше оборудование - 
+топового уровня, поэтому 
+мы работаем и быстро, 
+и филигранно</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__photo-wrapper">
+              <img src="img/feature-4.png" alt="Процесс фотосессии в студии" class="feature-card__photo" width="242" height="172" loading="lazy">
+            </div>
+            <p class="feature-card__text">Мы не упускаем ни одной 
+детали, чтобы ваше фото 
+дышало теплом и 
+искренностью</p>
+          </article>
+        </div>
+        <div class="why-us__slider-wrap">
+          <div class="swiper features-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <article class="feature-card">
+                  <div class="feature-card__photo-wrapper">
+                    <img src="img/feature-1.png" alt="Фотограф за работой" class="feature-card__photo" loading="lazy">
+                  </div>
+                  <p class="feature-card__text">Наши фотографы - опытные профессионалы, объединяющие мастерство с талантом</p>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="feature-card">
+                  <div class="feature-card__photo-wrapper">
+                    <img src="img/feature-2.png" alt="Обработка снимков" class="feature-card__photo" loading="lazy">
+                  </div>
+                  <p class="feature-card__text">Результат - быстрее, чем вы успеете соскучиться по этому дню</p>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="feature-card">
+                  <div class="feature-card__photo-wrapper">
+                    <img src="img/feature-3.png" alt="Студийный свет" class="feature-card__photo" loading="lazy">
+                  </div>
+                  <p class="feature-card__text">Наше оборудование - топового уровня, работаем быстро и филигранно</p>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="feature-card">
+                  <div class="feature-card__photo-wrapper">
+                    <img src="img/feature-4.png" alt="Процесс фотосессии" class="feature-card__photo" loading="lazy">
+                  </div>
+                  <p class="feature-card__text">Мы не упускаем ни одной детали, чтобы фото дышало теплом и искренностью</p>
+                </article>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev" aria-label="Предыдущее преимущество"></div>
+            <div class="swiper-button-next" aria-label="Следующее преимущество"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="index.html" class="footer__logo" aria-label="Photo Studio">
+          <img src="img/logo.png" alt="Логотип Photo Studio" class="footer__logo-img" width="83" height="68">
+          <span class="footer__logo-text">Photo studio</span>
+        </a>
+
+        <div class="footer__contacts">
+          <div class="social footer__social">
+            <div class="social__item">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="Наш Instagram">
+                <img src="img/icons/icon-instagram.svg" alt="Instagram" class="social__icon social__icon--instagram" width="48" height="48">
+              </a>
+            </div>
+            <div class="social__item">
+              <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="Наш Telegram">
+                <img src="img/icons/icon-telegram.svg" alt="Telegram" class="social__icon social__icon--telegram" width="48" height="48">
+              </a>
+            </div>
+          </div>
+          <a href="contacts.html" class="footer__map-link">Посмотреть на карте</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="vendor/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

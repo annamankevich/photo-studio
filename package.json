@@ -1,0 +1,13 @@
+{
+  "name": "photo-studio",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "sass scss/style.scss css/style.css",
+    "watch": "sass --watch scss/style.scss css/style.css"
+  },
+  "devDependencies": {
+    "animate.css": "^4.1.1",
+    "sass": "^1.107.1",
+    "swiper": "^14.4.0"
+  }
+}

@@ -1,0 +1,132 @@
+// ==========================================================================
+// Стили подвала сайта (.footer)
+// Высота 200px, фон #777273, логотип, соцсети, ссылка на карту
+// ==========================================================================
+
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.footer {
+  width: 100%;
+  min-height: 200px;
+  background-color: $color-primary;
+  display: flex;
+  align-items: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+  @include md {
+    min-height: 130px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 8px;
+    transition: transform $duration-figma $ease-figma;
+
+    &:hover {
+      transform: scale(1.02);
+    }
+  }
+
+  &__logo-img {
+    width: 83px;
+    height: 68px;
+    object-fit: contain;
+
+    @include md {
+      width: 48px;
+      height: 38px;
+    }
+
+    @include xs {
+      width: 40px;
+      height: 32px;
+    }
+  }
+
+  &__logo-text {
+    font-family: $font-brand;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1;
+    color: $color-black;
+    white-space: nowrap;
+
+    @include md {
+      font-size: 28px;
+    }
+
+    @include xs {
+      font-size: 24px;
+    }
+  }
+
+  &__contacts {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+
+    @include lg {
+      gap: 24px;
+    }
+
+    @include md {
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+    }
+  }
+
+  &__social {
+    display: flex;
+    align-items: center;
+
+    @include md {
+      gap: 12px;
+    }
+  }
+
+  // Ссылка «Посмотреть на карте» точь-в-точь по макету Figma (Component «Посмотреть на карте»)
+  &__map-link {
+    font-family: $font-base;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $color-black;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: $transition-figma;
+
+    // Ховер состояние из Figma: шрифт 27px Bold, цвет #FFFFFF
+    &:hover {
+      color: $color-white;
+      font-size: 27px;
+      font-weight: 700;
+    }
+
+    @include md {
+      font-size: 14px;
+      line-height: 1.15;
+      white-space: normal;
+      text-align: right;
+      max-width: 105px;
+
+      &:hover {
+        font-size: 14px;
+        font-weight: 700;
+      }
+    }
+  }
+}

@@ -1,0 +1,268 @@
+// ==========================================================================
+// Стили контактных карточек (.contact-card)
+// 480x232px, скругление 30px, ховер фон #777273, текст #FFFFFF
+// ==========================================================================
+
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 480px;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 232px;
+  background-color: $color-gray-bg;
+  border: 1px solid $color-black;
+  border-radius: $radius-xl;
+  padding: 24px 30px;
+  gap: 24px;
+  transition: $transition-figma;
+  cursor: pointer;
+
+  // Ховер состояние точь-в-точь по макету Figma (Variant2):
+  // Фон #777273, обводка 2px solid #000, текст и иконки становятся белыми
+  &:hover {
+    background-color: $color-primary;
+    border: 2px solid $color-black;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+
+    .contact-card__label,
+    .contact-card__text {
+      color: $color-white;
+    }
+
+    .contact-card__icon {
+      filter: brightness(0) invert(1);
+    }
+  }
+
+  @include xl {
+    min-height: 200px;
+    padding: 20px 24px;
+    gap: 18px;
+  }
+
+  @include lg {
+    min-height: 180px;
+    padding: 18px 20px;
+    gap: 16px;
+  }
+
+  @include md {
+    max-width: 100%;
+    min-height: 140px;
+    padding: 16px 18px;
+    gap: 12px;
+    border-radius: 24px;
+  }
+
+  @include sm {
+    min-height: 110px;
+    padding: 12px 10px;
+    gap: 8px;
+    border-radius: 20px;
+  }
+
+  @include xs {
+    min-height: 100px;
+    padding: 10px 8px;
+    gap: 6px;
+    border-radius: 18px;
+  }
+
+  &--social {
+    &:hover {
+      .contact-card__social-icon {
+        filter: brightness(0) invert(1);
+      }
+    }
+  }
+
+  &__icon-wrap {
+    width: 85px;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    @include md {
+      width: 48px;
+      height: 48px;
+    }
+
+    @include sm {
+      width: 32px;
+      height: 32px;
+    }
+
+    @include xs {
+      width: 26px;
+      height: 26px;
+    }
+  }
+
+  &__icon {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    transition: filter $duration-figma $ease-figma;
+  }
+
+  &__social-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+
+    @include md {
+      gap: 6px;
+    }
+
+    @include xs {
+      gap: 4px;
+    }
+  }
+
+  &__social-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    text-decoration: none;
+
+    @include md {
+      gap: 6px;
+    }
+  }
+
+  &__social-icon {
+    display: block;
+    object-fit: contain;
+    flex-shrink: 0;
+    transition: filter $duration-figma $ease-figma;
+
+    &--instagram {
+      width: 36px;
+      height: 36px;
+
+      @include md {
+        width: 26px;
+        height: 26px;
+      }
+
+      @include sm {
+        width: 18px;
+        height: 18px;
+      }
+
+      @include xs {
+        width: 16px;
+        height: 16px;
+      }
+    }
+
+    &--telegram {
+      width: 34px;
+      height: 34px;
+
+      @include md {
+        width: 24px;
+        height: 24px;
+      }
+
+      @include sm {
+        width: 18px;
+        height: 18px;
+      }
+
+      @include xs {
+        width: 16px;
+        height: 16px;
+      }
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+
+    @include md {
+      gap: 4px;
+    }
+  }
+
+  &__label {
+    font-family: $font-base;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $color-black;
+    transition: color $duration-figma $ease-figma;
+
+    @include xl {
+      font-size: 22px;
+    }
+
+    @include lg {
+      font-size: 18px;
+    }
+
+    @include md {
+      font-size: 16px;
+    }
+
+    @include sm {
+      font-size: 13.5px;
+    }
+
+    @include xs {
+      font-size: 13px;
+    }
+  }
+
+  &__text {
+    font-family: $font-base;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: $color-black;
+    text-decoration: none;
+    white-space: pre-line;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    min-width: 0;
+    transition: color $duration-figma $ease-figma;
+
+    @include xl {
+      font-size: 26px;
+    }
+
+    @include lg {
+      font-size: 22px;
+    }
+
+    @include md {
+      font-size: 18px;
+    }
+
+    @include sm {
+      font-size: 13.5px;
+      line-height: 1.25;
+    }
+
+    @include xs {
+      font-size: 13px;
+    }
+  }
+}

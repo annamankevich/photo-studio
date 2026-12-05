@@ -1,0 +1,223 @@
+// ==========================================================================
+// Стили шапки (.header) и навигации (.nav)
+// Ховер точь-в-точь по макету: шрифт 32px -> 36px Bold, цвет #000 -> #FFF
+// ==========================================================================
+
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  background-color: $color-primary;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+  @include md {
+    height: 70px;
+  }
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 90px;
+
+    @include md {
+      height: 70px;
+    }
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+    gap: 8px;
+    transition: transform $duration-figma $ease-figma;
+
+    &:hover {
+      transform: scale(1.02);
+    }
+  }
+
+  &__logo-img {
+    width: 83px;
+    height: 58px;
+    object-fit: contain;
+
+    @include md {
+      width: 60px;
+      height: 42px;
+    }
+
+    @include xs {
+      width: 50px;
+      height: 35px;
+    }
+  }
+
+  &__logo-text {
+    font-family: $font-brand;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1;
+    color: $color-black;
+    white-space: nowrap;
+
+    @include lg {
+      font-size: 38px;
+    }
+
+    @include md {
+      font-size: 32px;
+    }
+
+    @include xs {
+      font-size: 26px;
+    }
+  }
+
+  // Бургер-кнопка для мобильных устройств
+  &__burger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 32px;
+    height: 22px;
+    padding: 0;
+    cursor: pointer;
+    z-index: 110;
+
+    @include md {
+      display: flex;
+    }
+
+    span {
+      display: block;
+      width: 100%;
+      height: 3px;
+      background-color: $color-black;
+      border-radius: 2px;
+      transition: $transition-figma;
+    }
+
+    &--active {
+      span:nth-child(1) {
+        transform: translateY(9.5px) rotate(45deg);
+      }
+      span:nth-child(2) {
+        opacity: 0;
+      }
+      span:nth-child(3) {
+        transform: translateY(-9.5px) rotate(-45deg);
+      }
+    }
+  }
+}
+
+// Навигационное меню
+.nav {
+  display: flex;
+  align-items: center;
+
+  @include md {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background-color: rgba($color-primary, 0.98);
+    backdrop-filter: blur(8px);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    transform: translateX(-100%);
+    transition: transform $duration-figma $ease-figma;
+    z-index: 105;
+
+    &--open {
+      transform: translateX(0);
+    }
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    @include lg {
+      gap: 10px;
+    }
+
+    @include md {
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  // Ссылка меню точь-в-точь по макету Figma (компонент «Главная», «О нас», «Услуги», «Контакты»)
+  &__link {
+    font-family: $font-base;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $color-black;
+    padding: 6px 14px;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: $transition-figma;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    // Ховер состояние из Figma: шрифт становится 36px Bold, цвет #FFFFFF
+    &:hover,
+    &--active {
+      color: $color-white;
+      font-size: 36px;
+      font-weight: 700;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    @include xl {
+      font-size: 26px;
+      padding: 4px 10px;
+
+      &:hover,
+      &--active {
+        font-size: 28px;
+      }
+    }
+
+    @include lg {
+      font-size: 20px;
+      padding: 4px 6px;
+
+      &:hover,
+      &--active {
+        font-size: 22px;
+      }
+    }
+
+    @include md {
+      font-size: 24px;
+      padding: 10px 20px;
+
+      &:hover,
+      &--active {
+        font-size: 26px;
+      }
+    }
+  }
+}

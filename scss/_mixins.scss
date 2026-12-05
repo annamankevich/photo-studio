@@ -1,0 +1,58 @@
+// ==========================================================================
+// Миксины адаптивной верстки и Flexbox
+// ==========================================================================
+
+@use 'variables' as *;
+
+// До 1200px (ноутбуки)
+@mixin xl {
+  @media (max-width: #{$bp-xl}) {
+    @content;
+  }
+}
+
+// До 1024px (планшеты горизонтальные)
+@mixin lg {
+  @media (max-width: #{$bp-lg}) {
+    @content;
+  }
+}
+
+// До 768px (планшеты вертикальные)
+@mixin md {
+  @media (max-width: #{$bp-md}) {
+    @content;
+  }
+}
+
+// До 480px (смартфоны)
+@mixin sm {
+  @media (max-width: #{$bp-sm}) {
+    @content;
+  }
+}
+
+// До 393px (iPhone 14 & 15 Pro)
+@mixin xs {
+  @media (max-width: #{$bp-xs}) {
+    @content;
+  }
+}
+
+// Flexbox вспомогательные миксины
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}

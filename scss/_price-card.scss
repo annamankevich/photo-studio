@@ -1,0 +1,183 @@
+// ==========================================================================
+// Стили секции услуг (.services-section) и карточек с ценами (.price-card)
+// Скругление 30px, ховер фон #777273, текст #FFFFFF
+// ==========================================================================
+
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.services-section {
+  background-color: $color-gray-bg;
+  padding-top: 45px;
+  padding-bottom: 55px;
+
+  @include md {
+    padding-top: 32px;
+    padding-bottom: 36px;
+  }
+
+  &__title {
+    font-family: $font-base;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $color-black;
+    margin-bottom: 36px;
+
+    @include md {
+      font-size: 38px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    @include sm {
+      font-size: 30px;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 30px;
+
+    @include lg {
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    @include md {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+  }
+}
+
+// Карточка тарифа услуги точь-в-точь по макету Figma (Group 14, 15, 16)
+.price-card {
+  display: flex;
+  flex-direction: column;
+  width: 325px;
+  min-height: 350px;
+  background-color: $color-gray-bg;
+  border: 2px solid $color-black;
+  border-radius: $radius-xl;
+  padding: 24px 20px;
+  flex-shrink: 0;
+  transition: $transition-figma;
+  cursor: pointer;
+
+  // Ховер точь-в-точь по Variant2 из Figma Prototype:
+  // Фон становится #777273, все тексты внутри становятся белыми #FFFFFF
+  &:hover {
+    background-color: $color-primary;
+    border: 2px solid $color-black;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+
+    .price-card__title,
+    .price-card__item,
+    .price-card__price {
+      color: $color-white;
+    }
+  }
+
+  @include xl {
+    width: 310px;
+  }
+
+  @include lg {
+    width: 320px;
+    max-width: 100%;
+    padding: 22px 20px;
+  }
+
+  @include md {
+    width: 100%;
+    max-width: 340px;
+    min-height: auto;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  &__title {
+    font-family: $font-base;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $color-black;
+    margin-bottom: 20px;
+    white-space: pre-line;
+    word-break: normal;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    transition: color $duration-figma $ease-figma;
+
+    @include xl {
+      font-size: 28px;
+    }
+
+    @include lg {
+      font-size: 26px;
+    }
+
+    @include md {
+      font-size: 28px;
+    }
+
+    @include sm {
+      font-size: 24px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    margin-bottom: 24px;
+  }
+
+  &__item {
+    font-family: $font-base;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: $color-black;
+    position: relative;
+    padding-left: 18px;
+    transition: color $duration-figma $ease-figma;
+
+    &::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    @include lg {
+      font-size: 22px;
+    }
+
+    @include sm {
+      font-size: 18px;
+    }
+  }
+
+  &__price {
+    font-family: $font-base;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1;
+    color: $color-black;
+    margin-top: auto;
+    text-align: center;
+    transition: color $duration-figma $ease-figma;
+
+    @include sm {
+      font-size: 24px;
+    }
+  }
+}

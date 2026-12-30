@@ -1,8 +1,11 @@
+// ==========================================================================
+// Базовые стили, сброс, типографика и контейнер
+// ==========================================================================
 
 @use 'variables' as *;
 @use 'mixins' as *;
 
-
+// Подключение шрифтов Google Fonts
 @import url('https://fonts.googleapis.com/css2?family=Grey+Qo&family=Inter:wght@400;500;600;700&display=swap');
 
 // Сброс стилей
@@ -76,7 +79,7 @@ select {
   border: 0;
 }
 
-
+// Контейнер контента (1148px в центре фрейма 1440px)
 .container {
   max-width: $container-width;
   width: 100%;
@@ -91,7 +94,7 @@ select {
   }
 }
 
-
+// Настройка animate.css для интерактивных элементов
 :root {
   --animate-duration: 0.5s;
 }

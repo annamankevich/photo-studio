@@ -1,9 +1,17 @@
-
+/**
+ * Главный скрипт проекта Photo Studio
+ * - Инициализация Swiper.js для адаптивных слайдеров
+ * - Интеграция animate.css через IntersectionObserver
+ * - Мобильное бургер-меню с доступностью (a11y)
+ * - Валидация и отправка формы записи
+ */
 
 document.addEventListener('DOMContentLoaded', function () {
   'use strict';
 
-  
+  // ========================================================================
+  // 1. Мобильное бургер-меню
+  // ========================================================================
   const burgerBtn = document.querySelector('.header__burger');
   const mainNav = document.querySelector('.nav');
 
@@ -16,7 +24,7 @@ document.addEventListener('DOMContentLoaded', function () {
       document.body.classList.toggle('no-scroll', !isExpanded);
     });
 
-
+    // Закрытие меню при клике по ссылке
     const navLinks = mainNav.querySelectorAll('.nav__link');
     navLinks.forEach(function (link) {
       link.addEventListener('click', function () {
@@ -28,9 +36,11 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  
+  // ========================================================================
+  // 2. Интеграция Swiper.js
+  // ========================================================================
   if (typeof Swiper !== 'undefined') {
-
+    // Слайдер галереи на мобильных экранах
     const gallerySliderEl = document.querySelector('.gallery-swiper');
     if (gallerySliderEl) {
       new Swiper(gallerySliderEl, {
@@ -62,6 +72,7 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     }
 
+    // Слайдер преимуществ на мобильных экранах
     const featuresSliderEl = document.querySelector('.features-swiper');
     if (featuresSliderEl) {
       new Swiper(featuresSliderEl, {
@@ -85,7 +96,7 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     }
 
-
+    // Слайдер залов на мобильных экранах
     const hallsSliderEl = document.querySelector('.halls-swiper');
     if (hallsSliderEl) {
       new Swiper(hallsSliderEl, {
@@ -99,7 +110,10 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 
- 
+  // ========================================================================
+  // 3. Валидация и интерактивность формы записи
+  // Использование animate.css для микроанимаций валидации (headShake / fadeIn)
+  // ========================================================================
   const bookingForm = document.querySelector('.form--booking');
 
   if (bookingForm) {
@@ -114,7 +128,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       let isValid = true;
 
-  
+      // Валидация имени
       if (!nameInput.value.trim()) {
         showError(nameInput, 'Пожалуйста, введите ваше имя');
         isValid = false;
@@ -122,7 +136,7 @@ document.addEventListener('DOMContentLoaded', function () {
         clearError(nameInput);
       }
 
-   
+      // Валидация номера телефона
       const phoneVal = phoneInput.value.trim();
       const phoneRegex = /^[+]?[0-9\s\-()]{7,20}$/;
       if (!phoneVal) {
@@ -135,6 +149,7 @@ document.addEventListener('DOMContentLoaded', function () {
         clearError(phoneInput);
       }
 
+      // Если все поля валидны
       if (isValid) {
         if (statusBox) {
           statusBox.textContent = 'Спасибо! Ваша заявка принята. Мы свяжемся с вами в ближайшее время.';

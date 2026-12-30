@@ -1,3 +1,7 @@
+// ==========================================================================
+// Стили шапки (.header) и навигации (.nav)
+// Ховер точь-в-точь по макету: шрифт 32px -> 36px Bold, цвет #000 -> #FFF
+// ==========================================================================
 
 @use 'variables' as *;
 @use 'mixins' as *;
@@ -77,7 +81,7 @@
     }
   }
 
-  
+  // Бургер-кнопка для мобильных устройств
   &__burger {
     display: none;
     flex-direction: column;
@@ -115,6 +119,7 @@
   }
 }
 
+// Навигационное меню
 .nav {
   display: flex;
   align-items: center;
@@ -161,7 +166,7 @@
     justify-content: center;
   }
 
-  
+  // Ссылка меню точь-в-точь по макету Figma (компонент «Главная», «О нас», «Услуги», «Контакты»)
   &__link {
     font-family: $font-base;
     font-size: 32px;
@@ -176,7 +181,7 @@
     align-items: center;
     justify-content: center;
 
-    
+    // Ховер состояние из Figma: шрифт становится 36px Bold, цвет #FFFFFF
     &:hover,
     &--active {
       color: $color-white;

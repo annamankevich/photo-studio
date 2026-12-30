@@ -1,3 +1,6 @@
+// ==========================================================================
+// Стили страницы ошибки 404 (Not Found)
+// ==========================================================================
 
 @use 'variables' as *;
 @use 'mixins' as *;
@@ -30,7 +33,7 @@
     font-weight: 700;
     line-height: 1;
     letter-spacing: -2px;
-    color: $color-primary; 
+    color: $color-primary; // Фирменный #777273
     margin-bottom: 20px;
 
     @include sm {

@@ -1,3 +1,8 @@
+// ==========================================================================
+// Стили секции преимуществ (.why-us) и карточек (.feature-card)
+// Скругление 25px, фото 238x172 (скругление 20px), ховер #777273
+// ==========================================================================
+
 @use 'variables' as *;
 @use 'mixins' as *;
 
@@ -48,11 +53,11 @@
     }
 
     @include md {
-      display: none; 
+      display: none; // На мобильных переключается на Swiper-слайдер
     }
   }
 
- 
+  // Мобильный Swiper-слайдер для карточек преимуществ
   &__slider-wrap {
     display: none;
 
@@ -64,7 +69,7 @@
   }
 }
 
-
+// Карточка преимущества точь-в-точь по макету Figma (Component 7, 8, 9, 10)
 .feature-card {
   display: flex;
   flex-direction: column;
@@ -78,7 +83,8 @@
   transition: $transition-figma;
   cursor: pointer;
 
- 
+  // Ховер точь-в-точь по Variant2 из Figma Prototype:
+  // Фон становится #777273, рамка 2px, текст белый #FFFFFF
   &:hover {
     background-color: $color-primary;
     border: 2px solid $color-black;

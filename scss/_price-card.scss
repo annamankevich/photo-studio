@@ -1,3 +1,7 @@
+// ==========================================================================
+// Стили секции услуг (.services-section) и карточек с ценами (.price-card)
+// Скругление 30px, ховер фон #777273, текст #FFFFFF
+// ==========================================================================
 
 @use 'variables' as *;
 @use 'mixins' as *;
@@ -51,7 +55,7 @@
   }
 }
 
-
+// Карточка тарифа услуги точь-в-точь по макету Figma (Group 14, 15, 16)
 .price-card {
   display: flex;
   flex-direction: column;
@@ -65,7 +69,8 @@
   transition: $transition-figma;
   cursor: pointer;
 
- 
+  // Ховер точь-в-точь по Variant2 из Figma Prototype:
+  // Фон становится #777273, все тексты внутри становятся белыми #FFFFFF
   &:hover {
     background-color: $color-primary;
     border: 2px solid $color-black;

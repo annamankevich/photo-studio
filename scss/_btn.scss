@@ -1,3 +1,7 @@
+// ==========================================================================
+// Стили кнопок (.btn) с анимациями точь-в-точь из прототипа Figma
+// Smart animate, Ease out, 300ms
+// ==========================================================================
 
 @use 'variables' as *;
 @use 'mixins' as *;
@@ -21,7 +25,8 @@
   transition: $transition-figma;
   user-select: none;
 
- 
+  // Точное воспроизведение состояния Variant2 из Figma Prototype:
+  // While hovering -> Change to: Variant2 (bg #777273, border 2px solid #000, font Bold, scale 1.03)
   &:hover {
     background-color: $color-primary;
     border: 2px solid $color-black;
@@ -59,7 +64,7 @@
     font-size: 18px;
   }
 
-  
+  // Кнопка «Смотреть еще» в галерее (Rectangle 51)
   &--gallery {
     width: 335px;
     height: 80px;
@@ -101,7 +106,7 @@
     }
   }
 
- 
+  // Кнопка «Отправить» в форме (Component 12)
   &--submit {
     width: 320px;
     height: 90px;
@@ -142,7 +147,7 @@
     }
   }
 
-  
+  // Кнопка в карточке зала
   &--hall {
     width: 180px;
     height: 50px;

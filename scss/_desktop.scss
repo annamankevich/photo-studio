@@ -1,0 +1,415 @@
+/* Размеры десктопного макета фотостудии */
+@media (min-width: 1201px) {
+  .container {
+    padding-inline: 0;
+  }
+
+  .header {
+    box-shadow: none;
+  }
+
+  .header__logo,
+  .footer__logo {
+    gap: 2px;
+  }
+
+  .header__logo-img,
+  .footer__logo-img {
+    width: 66px;
+    height: 66px;
+    transform: scale(1.48);
+  }
+
+  .header__logo-text,
+  .footer__logo-text {
+    transform: translate(-4px, -4px);
+  }
+
+  .nav {
+    margin-right: 42px;
+  }
+
+  .nav__list {
+    gap: 29px;
+  }
+
+  .nav__link,
+  .nav__link--active {
+    padding: 0;
+    font-size: 32px;
+    font-weight: 400;
+    color: #000;
+    text-shadow: none;
+  }
+
+  .nav__link:hover {
+    font-size: 32px;
+    transform: scale(1.06);
+  }
+
+  .footer__inner {
+    padding-inline: 7px 34px;
+    padding-bottom: 14px;
+  }
+
+  .footer__contacts,
+  .social {
+    gap: 37px;
+  }
+
+  .social__icon--instagram {
+    width: 68px;
+    height: 68px;
+    max-width: none;
+  }
+
+  .social__icon--telegram {
+    width: 60px;
+    height: 60px;
+  }
+
+  .hero {
+    align-items: flex-start;
+    padding-top: 154px;
+  }
+
+  .hero__content {
+    margin-left: 151px;
+  }
+
+  .hero__title {
+    line-height: 1;
+  }
+
+  .hero__subtitle {
+    margin: -16px 0 76px 20px;
+    line-height: 1.2;
+  }
+
+  .about-info {
+    padding-top: 123px;
+  }
+
+  .about-info__content {
+    margin-left: 30px;
+    max-width: 400px;
+  }
+
+  .about-info__title {
+    margin-bottom: 0;
+  }
+
+  .about-info__text {
+    line-height: 1.2;
+    margin-left: 3px;
+  }
+
+  .hero:has(+ .about-info) .hero__action {
+    margin: -5px 0 0 20px;
+  }
+
+  .gallery {
+    padding-block: 81px 38px;
+  }
+
+  .gallery__grid {
+    gap: 0;
+    width: 1060px;
+    margin-left: 21px;
+  }
+
+  .gallery__top {
+    margin: 0 0 46px 7px;
+  }
+
+  .gallery__intro {
+    margin-top: -13px;
+    max-width: 425px;
+  }
+
+  .gallery__title {
+    margin-bottom: 28px;
+  }
+
+  .gallery__desc {
+    line-height: 31px;
+  }
+
+  .gallery__top-cards {
+    gap: 47px;
+  }
+
+  .gallery__row {
+    gap: 0;
+    margin-right: 1px;
+  }
+
+  .gallery__top + .gallery__row {
+    margin-inline: 7px 0;
+  }
+
+  .gallery__row + .gallery__row {
+    margin-top: 71px;
+  }
+
+  .gallery__row:last-child {
+    margin-top: 38px;
+  }
+
+  .gallery__row .gallery-item:nth-child(2) {
+    margin-right: 6px;
+  }
+
+  .gallery__top + .gallery__row .gallery-item:nth-child(2) {
+    margin-right: 3px;
+  }
+
+  .gallery__row:last-child .gallery-item:nth-child(2) {
+    margin-right: 8px;
+  }
+
+  .gallery__more-wrap {
+    align-items: flex-end;
+  }
+
+  .gallery-item {
+    outline: 1px solid #000;
+    outline-offset: -1px;
+    box-shadow: none;
+  }
+
+  .why-us {
+    background: #e8eaef;
+    padding-block: 36px 65px;
+  }
+
+  .why-us__title {
+    margin: 0 0 32px -4px;
+    font-size: 64px;
+    line-height: 77px;
+  }
+
+  .why-us__grid {
+    justify-content: flex-start;
+    gap: 20px;
+  }
+
+  .feature-card {
+    border-radius: 0;
+    background: #e8eaef;
+    padding: 7px;
+  }
+
+  .feature-card:last-child {
+    margin-left: 29px;
+  }
+
+  .feature-card:nth-child(3) {
+    width: 256px;
+  }
+
+  .feature-card__photo-wrapper {
+    margin-bottom: 14px;
+  }
+
+  .feature-card__text {
+    padding: 0 2px;
+    letter-spacing: -.15px;
+    line-height: 21px;
+  }
+
+  .services-section {
+    padding-block: 29px 0;
+  }
+
+  .services-section__title,
+  .services-section__cards {
+    margin-left: 15px;
+  }
+
+  .services-section__title {
+    margin-bottom: 44px;
+  }
+
+  .services-section__cards {
+    justify-content: flex-start;
+    gap: 47px;
+  }
+
+  .price-card {
+    padding: 16px 12px 31px;
+  }
+
+  .price-card__title {
+    margin: 0 0 17px 14px;
+    font-size: 35px;
+    hyphens: none;
+  }
+
+  .price-card:nth-child(2) .price-card__title {
+    margin-left: -5px;
+  }
+
+  .price-card__list {
+    gap: 0;
+    margin-bottom: 0;
+  }
+
+  .price-card__item {
+    padding-left: 28px;
+  }
+
+  .price-card:first-child .price-card__item:last-child {
+    padding-left: 25px;
+  }
+
+  .price-card:first-child .price-card__item:last-child::before {
+    content: none;
+  }
+
+  .price-card__price {
+    padding-right: 34px;
+  }
+
+  .price-card:nth-child(2) .price-card__price {
+    padding-right: 10px;
+  }
+
+  .halls-section {
+    padding-block: 87px 110px;
+  }
+
+  .halls-section__title {
+    margin: 0 0 12px 28px;
+  }
+
+  .halls-section__list {
+    align-items: flex-start;
+    margin-left: 28px;
+    gap: 30px;
+  }
+
+  .hall-card {
+    height: 250px;
+    border-radius: 0;
+    border-width: 2px;
+  }
+
+  .hall-card:nth-child(3) {
+    margin-top: 120px;
+  }
+
+  .hall-card:last-child {
+    margin-top: -2px;
+  }
+
+  .hall-card__photo-wrapper {
+    width: 272px;
+    border-right-width: 2px;
+  }
+
+  .hall-card__content {
+    padding: 12px 25px 16px;
+  }
+
+  .hall-card__header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  .btn--hall {
+    width: 360px;
+    height: 65px;
+    background-color: #d9d9d9;
+    font-size: 35px;
+  }
+
+  .contacts-section {
+    padding-block: 31px 69px;
+  }
+
+  .contacts-section--booking {
+    padding-bottom: 110px;
+  }
+
+  .contacts-section__title {
+    margin-bottom: 29px;
+  }
+
+  .contacts-section:not(.contacts-section--booking) {
+    padding-top: 35px;
+  }
+
+  .contacts-section:not(.contacts-section--booking) .contacts-section__title {
+    margin: 0 0 17px 14px;
+  }
+
+  .form__input {
+    padding-inline: 33px;
+  }
+
+  .form__submit-wrap {
+    justify-content: center;
+    margin-top: 0;
+  }
+
+  .contacts-section__cards {
+    margin-left: 14px;
+    row-gap: 35px;
+  }
+
+  .contact-card {
+    background-color: #d9d9d9;
+    border-width: 2px;
+    gap: 15px;
+    padding: 24px 20px 24px 36px;
+  }
+
+  .contact-card__info {
+    gap: 0;
+  }
+
+  .contact-card__icon,
+  .contact-card__icon-wrap {
+    width: 90px;
+    height: 90px;
+  }
+
+  .contact-card__label,
+  .contact-card__text {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+
+  .contact-card:nth-child(2) {
+    padding-left: 29px;
+    padding-bottom: 36px;
+  }
+
+  .contact-card__social-list {
+    gap: 19px;
+  }
+
+  .contact-card__social-item {
+    gap: 58px;
+  }
+
+  .contact-card--social {
+    padding-left: 30px;
+  }
+
+  .contact-card__social-icon {
+    width: 74px;
+    height: 74px;
+  }
+}
+
+.gallery-item__img[src$="gallery-7.png"] {
+  width: 66.3%;
+  height: 151%;
+  margin: 0 auto;
+  translate: 0 -17%;
+  rotate: -90deg;
+}
+

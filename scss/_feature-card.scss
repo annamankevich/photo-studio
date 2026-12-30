@@ -1,0 +1,140 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.why-us {
+  background-color: $color-white;
+  padding-top: 50px;
+  padding-bottom: 60px;
+
+  @include md {
+    padding-top: 36px;
+    padding-bottom: 40px;
+    background-color: $color-gray-bg;
+  }
+
+  &__title {
+    font-family: $font-base;
+    font-size: 65px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $color-black;
+    margin-bottom: 36px;
+
+    @include xl {
+      font-size: 52px;
+    }
+
+    @include md {
+      font-size: 38px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    @include sm {
+      font-size: 32px;
+    }
+  }
+
+  &__grid {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 20px;
+
+    @include lg {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+    }
+
+    @include md {
+      display: none; 
+    }
+  }
+
+ 
+  &__slider-wrap {
+    display: none;
+
+    @include md {
+      display: block;
+      width: 100%;
+      position: relative;
+    }
+  }
+}
+
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  width: 260px;
+  min-height: 310px;
+  background-color: $color-gray-bg;
+  border: 1px solid $color-black;
+  border-radius: $radius-lg;
+  padding: 10px 10px 16px;
+  flex-shrink: 0;
+  transition: $transition-figma;
+  cursor: pointer;
+
+ 
+  &:hover {
+    background-color: $color-primary;
+    border: 2px solid $color-black;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+    .feature-card__text {
+      color: $color-white;
+    }
+  }
+
+  @include xl {
+    width: 240px;
+  }
+
+  @include lg {
+    width: 220px;
+  }
+
+  @include md {
+    width: 100%;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  &__photo-wrapper {
+    width: 100%;
+    height: 172px;
+    border: 1px solid $color-black;
+    border-radius: $radius-md;
+    overflow: hidden;
+    margin-bottom: 12px;
+    flex-shrink: 0;
+  }
+
+  &__photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform $duration-figma $ease-figma;
+  }
+
+  &__text {
+    font-family: $font-base;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: $color-black;
+    padding: 0 4px;
+    white-space: pre-line;
+    transition: color $duration-figma $ease-figma;
+
+    @include md {
+      font-size: 15px;
+    }
+  }
+}

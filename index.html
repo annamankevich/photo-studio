@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Studio — Главная</title>
+  <meta name="description" content="Фотостудия Photo studio — место, где можно зафиксировать идеальные моменты. Профессиональная съемка, аренда залов, портретные и свадебные фотосессии.">
+  <link rel="stylesheet" href="vendor/animate.min.css">
+  <link rel="stylesheet" href="vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo" aria-label="Photo Studio Главная">
+          <img src="img/logo.png" alt="Логотип Photo Studio" class="header__logo-img" width="83" height="58">
+          <span class="header__logo-text">Photo studio</span>
+        </a>
+        <button class="header__burger" aria-label="Открыть мобильное меню" aria-expanded="false" aria-controls="main-navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav" id="main-navigation" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="index.html" class="nav__link nav__link--active" aria-current="page">Главная</a>
+            </li>
+            <li class="nav__item">
+              <a href="about.html" class="nav__link">О нас</a>
+            </li>
+            <li class="nav__item">
+              <a href="services.html" class="nav__link">Услуги</a>
+            </li>
+            <li class="nav__item">
+              <a href="contacts.html" class="nav__link">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content">
+          <h1 class="hero__title">Photo studio -</h1>
+          <p class="hero__subtitle">место, где можно зафиксировать
+идеальные моменты</p>
+          <div class="hero__action">
+            <a href="services.html" class="btn">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="gallery">
+      <div class="container">
+        <div class="gallery__grid">
+          <div class="gallery__top">
+            <div class="gallery__intro">
+              <h2 class="gallery__title">Галерея работ</h2>
+              <p class="gallery__desc">Посмотрите на наши потрясающие фотографии, которые отображают моменты, запечатленные с уникальной точки зрения, от свадеб до профессиональных портретов.</p>
+            </div>
+            <div class="gallery__top-cards">
+              <article class="gallery-item gallery-item--tall">
+                <img src="img/gallery-1.png" alt="Портретная съемка девушки у новогоднего стола" class="gallery-item__img" width="250" height="300" loading="lazy">
+              </article>
+              <article class="gallery-item gallery-item--tall">
+                <img src="img/gallery-2.png" alt="Портретная съемка модели крупным планом" class="gallery-item__img" width="250" height="300" loading="lazy">
+              </article>
+            </div>
+          </div>
+
+          <div class="gallery__row">
+            <article class="gallery-item gallery-item--std">
+              <img src="img/gallery-3.png" alt="Свадебная фотосессия пары на природе" class="gallery-item__img" width="335" height="222" loading="lazy">
+            </article>
+            <article class="gallery-item gallery-item--std">
+              <img src="img/gallery-5.png" alt="Романтическая съемка в лучах заката" class="gallery-item__img" width="335" height="222" loading="lazy">
+            </article>
+            <article class="gallery-item gallery-item--std">
+              <img src="img/gallery-4.png" alt="Нежная фотосессия с цветами" class="gallery-item__img" width="335" height="222" loading="lazy">
+            </article>
+          </div>
+
+          <div class="gallery__row">
+            <article class="gallery-item gallery-item--std">
+              <img src="img/gallery-10.png" alt="Черно-белая фотосессия пары на диване" class="gallery-item__img" width="335" height="222" loading="lazy">
+            </article>
+            <article class="gallery-item gallery-item--std">
+              <img src="img/gallery-6.png" alt="Студийная фотосессия девушки на зеленом диване" class="gallery-item__img" width="335" height="222" loading="lazy">
+            </article>
+            <article class="gallery-item gallery-item--std">
+              <img src="img/gallery-9.png" alt="Элегантная студийная фотосессия модели" class="gallery-item__img" width="335" height="222" loading="lazy">
+            </article>
+          </div>
+
+          <div class="gallery__row">
+            <article class="gallery-item gallery-item--std">
+              <img src="img/gallery-8.png" alt="Свадебная фотосессия на траве" class="gallery-item__img" width="335" height="222" loading="lazy">
+            </article>
+            <article class="gallery-item gallery-item--std">
+              <img src="img/gallery-7.png" alt="Портрет девушки на деревянном стуле" class="gallery-item__img" width="335" height="222" loading="lazy">
+            </article>
+            <div class="gallery__more-wrap">
+              <a href="services.html" class="btn btn--gallery">Смотреть еще</a>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__slider-wrap">
+          <div class="gallery__slider-intro">
+            <h2 class="gallery__slider-title">Галерея работ</h2>
+            <p class="gallery__slider-desc">Посмотрите на наши потрясающие фотографии, отображающие моменты от свадеб до портретов.</p>
+          </div>
+          <div class="swiper gallery-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-1.png" alt="Портретная съемка" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-2.png" alt="Студийная съемка крупным планом" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-3.png" alt="Свадебная съемка пары" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-5.png" alt="Романтическая съемка на закате" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-4.png" alt="Нежная фотосессия с цветами" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-10.png" alt="Черно-белая фотосессия" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-6.png" alt="Студийная фотосессия" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-9.png" alt="Элегантная фотосессия модели" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-8.png" alt="Свадебная фотосессия на природе" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="gallery-item gallery-item--std">
+                  <img src="img/gallery-7.png" alt="Портрет на стуле" class="gallery-item__img" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev" aria-label="Предыдущий слайд"></div>
+            <div class="swiper-button-next" aria-label="Следующий слайд"></div>
+          </div>
+          <div class="gallery__more-wrap" style="margin-top: 16px;">
+            <a href="services.html" class="btn btn--gallery">Смотреть еще</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="index.html" class="footer__logo" aria-label="Photo Studio">
+          <img src="img/logo.png" alt="Логотип Photo Studio" class="footer__logo-img" width="83" height="68">
+          <span class="footer__logo-text">Photo studio</span>
+        </a>
+
+        <div class="footer__contacts">
+          <div class="social footer__social">
+            <div class="social__item">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="Наш Instagram">
+                <img src="img/icons/icon-instagram.svg" alt="Instagram" class="social__icon social__icon--instagram" width="48" height="48">
+              </a>
+            </div>
+            <div class="social__item">
+              <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="Наш Telegram">
+                <img src="img/icons/icon-telegram.svg" alt="Telegram" class="social__icon social__icon--telegram" width="48" height="48">
+              </a>
+            </div>
+          </div>
+          <a href="contacts.html" class="footer__map-link">Посмотреть на карте</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="vendor/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

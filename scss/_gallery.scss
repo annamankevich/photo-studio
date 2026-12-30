@@ -1,0 +1,228 @@
+
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.gallery {
+  background-color: $color-gray-bg;
+  padding-top: 50px;
+  padding-bottom: 50px;
+
+  @include md {
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    @include md {
+      display: none; 
+    }
+  }
+
+  &__top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+
+    @include lg {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  &__intro {
+    display: flex;
+    flex-direction: column;
+    max-width: 440px;
+    flex: 1;
+
+    @include lg {
+      max-width: 100%;
+      text-align: center;
+    }
+  }
+
+  &__title {
+    font-family: $font-base;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $color-black;
+    margin-bottom: 24px;
+
+    @include xl {
+      font-size: 42px;
+    }
+
+    @include lg {
+      font-size: 36px;
+      margin-bottom: 16px;
+    }
+  }
+
+  &__desc {
+    font-family: $font-base;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: $color-black;
+
+    @include xl {
+      font-size: 22px;
+    }
+
+    @include lg {
+      font-size: 18px;
+    }
+  }
+
+  &__top-cards {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-shrink: 0;
+
+    @include xl {
+      gap: 20px;
+    }
+  }
+
+  &__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    @include xl {
+      gap: 20px;
+    }
+
+    @include lg {
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  }
+
+  &__more-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 335px;
+    height: 222px;
+
+    @include xl {
+      width: 300px;
+    }
+
+    @include lg {
+      width: 100%;
+      height: auto;
+      margin-top: 20px;
+    }
+  }
+
+
+  &__slider-wrap {
+    display: none;
+
+    @include md {
+      display: block;
+      width: 100%;
+      position: relative;
+    }
+  }
+
+  &__slider-intro {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  &__slider-title {
+    font-family: $font-base;
+    font-size: 34px;
+    font-weight: 600;
+    color: $color-black;
+    margin-bottom: 12px;
+
+    @include xs {
+      font-size: 28px;
+    }
+  }
+
+  &__slider-desc {
+    font-family: $font-base;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: $color-black;
+    padding: 0 10px;
+  }
+}
+
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: $radius-md;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: $transition-figma;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+
+    .gallery-item__img {
+      transform: scale(1.05);
+    }
+  }
+
+  &--tall {
+    width: 250px;
+    height: 300px;
+
+    @include xl {
+      width: 220px;
+      height: 270px;
+    }
+
+    @include lg {
+      width: 240px;
+      height: 290px;
+    }
+  }
+
+  &--std {
+    width: 335px;
+    height: 222px;
+
+    @include xl {
+      width: 300px;
+      height: 200px;
+    }
+
+    @include lg {
+      width: 280px;
+      height: 190px;
+    }
+
+    @include md {
+      width: 100%;
+      max-width: 350px;
+      height: 230px;
+      margin: 0 auto;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform $duration-figma $ease-figma;
+  }
+}

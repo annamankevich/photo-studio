@@ -1,0 +1,55 @@
+
+@use 'variables' as *;
+
+
+@mixin xl {
+  @media (max-width: #{$bp-xl}) {
+    @content;
+  }
+}
+
+
+@mixin lg {
+  @media (max-width: #{$bp-lg}) {
+    @content;
+  }
+}
+
+
+@mixin md {
+  @media (max-width: #{$bp-md}) {
+    @content;
+  }
+}
+
+
+@mixin sm {
+  @media (max-width: #{$bp-sm}) {
+    @content;
+  }
+}
+
+
+@mixin xs {
+  @media (max-width: #{$bp-xs}) {
+    @content;
+  }
+}
+
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}

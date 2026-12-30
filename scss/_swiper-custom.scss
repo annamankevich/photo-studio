@@ -1,0 +1,43 @@
+
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.swiper {
+  width: 100%;
+  padding-bottom: 40px !important;
+
+  &-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+  }
+
+ 
+  &-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background-color: $color-black;
+    opacity: 0.35;
+    transition: $transition-figma;
+
+    &-active {
+      opacity: 1;
+      background-color: $color-primary;
+      transform: scale(1.25);
+    }
+  }
+
+ 
+  &-button-prev,
+  &-button-next {
+    color: $color-primary !important;
+    width: 36px !important;
+    height: 36px !important;
+
+    &::after {
+      font-size: 24px !important;
+      font-weight: 700;
+    }
+  }
+}
